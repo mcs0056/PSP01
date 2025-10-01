@@ -1,5 +1,6 @@
 #PSP01
-GestionDeProcesos1_MiguelCeballosSanchez.pdf
+[GestionDeProcesos1_MiguelCeballosSanchez.pdf](https://github.com/user-attachments/files/22636002/GestionDeProcesos1_MiguelCeballosSanchez.pdf)
+
 
 📌 1. Aplicación lectorTexto
 
